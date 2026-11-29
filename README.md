@@ -206,6 +206,10 @@ flowchart LR
 
 - [So, you want to start self-hosting? Part 1](https://www.youtube.com/watch?v=zngSuqCM4d8)
 
+**Read**
+
+- [Headscale: run your own Tailscale control plane](https://www.grep.tips/articles/headscale)
+
 ## 06 Storage
 
 `kubernetes/components/` · Replicated volumes, databases, and backups you have actually restored.
