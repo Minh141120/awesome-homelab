@@ -258,6 +258,7 @@ flowchart LR
 - [favicons](https://github.com/peleda-app/favicons) - Self-hostable service that returns any website's icon, or an icon from packs such as Dashboard Icons and selfh.st, as a sandboxed SVG for dashboard tiles.
 - [homelab-doctor](https://github.com/alessio1999xx-debug/homelab-doctor-lite) - Read-only, one-command health check for a single host that reports stale container images, exposed ports, expiring certificates, silent cron jobs, and disk usage.
 - [argus-scout](https://github.com/smk762/argus-scout) - Reads Prometheus and incoming status events and writes briefings and recommendations, leaving every action to a person.
+- [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted web UI for several Kubernetes clusters with pods, events, logs, a kubectl console and certificate expiry tracking, installed with Helm or Docker Compose.
 
 **In the wild**
 
