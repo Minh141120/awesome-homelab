@@ -93,6 +93,7 @@ flowchart LR
 - [Harvester](https://harvesterhci.io) - Open-source HCI built on Kubernetes, KubeVirt, and Longhorn.
 - [TrueNAS](https://www.truenas.com) - ZFS-based NAS operating system.
 - [VirtoMir](https://github.com/onurbaydas/VirtoMir) - Web UI for KVM, QEMU and libvirt that installs on an existing Linux host, with an Ansible collection and a Terraform provider.
+- [vz](https://github.com/rayanparsa/vz) - Declarative VM and network labs on macOS from one YAML file, built on Apple's Virtualization framework.
 
 **In the wild**
 
