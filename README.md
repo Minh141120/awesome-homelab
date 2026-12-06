@@ -227,6 +227,7 @@ flowchart LR
 - [Restic](https://restic.net) - Fast, encrypted backups to many backends.
 - [Kopia](https://kopia.io) - Fast, encrypted backups with a UI.
 - [Borg](https://www.borgbackup.org) - Deduplicating, encrypted backups.
+- [DockNest](https://github.com/DahanItamar/DockNest) - Back up and restore Docker apps on your servers over SSH, with encrypted backups and restore tests.
 
 **In the wild**
 
