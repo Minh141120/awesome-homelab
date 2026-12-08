@@ -75,6 +75,7 @@ flowchart LR
 - [Starry Hope Mini PC Comparison Chart](https://www.starryhope.com/minipcs/minipc-comparison-chart/) - Sort and filter about 390 mini PCs by CPU, PassMark CPU Mark, memory, storage, and ports.
 - [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Estimate the VRAM or RAM an Ollama model needs by quantization and context length before choosing a GPU or RAM size.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
+- [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
 
 ## 01 Infrastructure
 
