@@ -70,6 +70,7 @@ flowchart LR
 - [Matt Gadient: 7 W Idle Server](https://mattgadient.com/7-watts-idle-on-intel-12th-13th-gen-the-foundation-for-building-a-low-power-server-nas) - Low-power build guide covering C-states and ASPM.
 - [Powertop](https://wiki.archlinux.org/title/Powertop) - Diagnose and tune idle power consumption.
 - [Sharpest system builder](https://sharpest.ai/build) - Price a home server, NAS or mini PC parts list from current new and used eBay listings.
+- [Used gaming PC handover checklist](https://www.ministryofgaming.com/blog/buying-a-used-gaming-pc) - Check the installed parts, test a used desktop during pickup, and price missing hardware before you pay.
 - [Homelab Power & Cost Calculator](https://techfuelhq.com/tools/power-cost-calculator/) - Estimate monthly, annual, and three-year electricity cost from device idle/load watts and local tariff.
 - [PrintableRacks](https://printableracks.com) - Plan a 10-inch mini rack in 3D and check that switches, mini PCs, and shelves fit the frame before buying or printing.
 - [Starry Hope Mini PC Comparison Chart](https://www.starryhope.com/minipcs/minipc-comparison-chart/) - Sort and filter about 390 mini PCs by CPU, PassMark CPU Mark, memory, storage, and ports.
