@@ -235,6 +235,7 @@ flowchart LR
 - [Kopia](https://kopia.io) - Fast, encrypted backups with a UI.
 - [Borg](https://www.borgbackup.org) - Deduplicating, encrypted backups.
 - [DockNest](https://github.com/DahanItamar/DockNest) - Back up and restore Docker apps on your servers over SSH, with encrypted backups and restore tests.
+- [s3-orchestrator](https://github.com/afreidah/s3-orchestrator) - One S3 endpoint that replicates data across S3-compatible providers, with read failover, per-provider quotas, and optional compression and encryption.
 
 **In the wild**
 
