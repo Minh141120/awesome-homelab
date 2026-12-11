@@ -218,6 +218,7 @@ flowchart LR
 **Read**
 
 - [Headscale: run your own Tailscale control plane](https://www.grep.tips/articles/headscale)
+- [Mini DC UPS vs AC UPS for ONT and router backup](https://outagefieldguide.com/compare/mini-dc-ups-vs-ac-ups-for-ont-and-router-backup/) - Compares backup-power approaches, device compatibility, and the upstream provider dependency.
 
 ## 06 Storage
 
