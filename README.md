@@ -272,6 +272,7 @@ flowchart LR
 - [argus-scout](https://github.com/smk762/argus-scout) - Reads Prometheus and incoming status events and writes briefings and recommendations, leaving every action to a person.
 - [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted web UI for several Kubernetes clusters with pods, events, logs, a kubectl console and certificate expiry tracking, installed with Helm or Docker Compose.
 - [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - Dashboard for mixed hosts over SSH: per-GPU utilization and VRAM, containers, disks, power cost, and a read-only MCP endpoint for AI agents.
+- [Nightbell](https://github.com/riveerxd/nightbell) - Android uptime monitor that polls HTTP, ping, TCP, UDP, Prometheus, Alertmanager, and IMAP locally with no server or account, waking the phone with a full-screen alarm.
 
 **In the wild**
 
