@@ -304,6 +304,7 @@ flowchart LR
 - [mise](https://mise.jdx.dev) - Pin every CLI tool version in the repo.
 - [just](https://just.systems) - Command runner for repeatable ops tasks.
 - [Task](https://taskfile.dev) - YAML-based task runner, common in older home-ops repos.
+- [shuntman](https://github.com/shuntman/shuntman) - Self-hosted GitHub Actions runners for private repositories on the Macs and Linux machines you already own, one throwaway container per job, with a fallback to GitHub-hosted runners.
 
 **In the wild**
 
