@@ -198,6 +198,7 @@ flowchart LR
 - [Headscale](https://headscale.net) - Self-hosted Tailscale control server.
 - [NetBird](https://github.com/netbirdio/netbird) - Open-source, self-hostable WireGuard mesh VPN.
 - [tailmux](https://github.com/GrowlyX/tailmux) - Keeps one machine on several tailnets at once, such as a Headscale homelab tailnet and a Tailscale one.
+- [Rayfish](https://rayfish.xyz) - Peer-to-peer mesh VPN over iroh with DHT discovery and Magic DNS, requiring no account or control server.
 - [Pangolin](https://github.com/fosrl/pangolin) - Self-hosted tunneled reverse proxy with SSO.
 - [Corvus](https://github.com/corvus-gateway/corvus) - Reverse proxy with a web console, Let's Encrypt, WAF rules and automatic IP bans.
 - [Zorven](https://github.com/tkodcumpeg4/zorven) - Self-hostable reverse proxy and outbound tunnel for exposing homelab services behind CGNAT.
