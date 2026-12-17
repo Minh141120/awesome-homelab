@@ -77,7 +77,7 @@ flowchart LR
 - [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Estimate the VRAM or RAM an Ollama model needs by quantization and context length before choosing a GPU or RAM size.
 - [quantized.uk VRAM Calculator](https://quantized.uk/tools/vram-calc/) - Browser estimate of VRAM for a local LLM by GGUF file bytes, KV cache type (f16, q8_0, q4_0) and context length, including MoE expert offload and multi-GPU splits.
 - [What LLM can my GPU run?](https://kextcache.com/what-llm-can-my-gpu-run/) - Sort 22 open models by VRAM, RAM and context into fits, partial offload or won't run, with speeds measured on an 8 GB RX 5700 XT where available.
-- [CheapVRAM](https://cheapvram.pages.dev) - Track shipped eBay $/GB VRAM, ECC server memory, enterprise SAS/NVMe drives, and 1L Mini-PCs across US, AU, and UK.
+- [CheapVRAM](https://cheapvram.com) - Track shipped eBay $/GB VRAM, ECC server memory, enterprise SAS/NVMe drives, and 1L Mini-PCs across US, AU, and UK.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
 
