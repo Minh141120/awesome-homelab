@@ -352,6 +352,7 @@ flowchart LR
 - [doco-cd](https://github.com/kimdre/doco-cd) - Deploy Docker Compose stacks from Git on push or poll.
 - [Komodo](https://github.com/moghtech/komodo) - Build and deploy Compose stacks across many servers from Git.
 - [Renovate for Docker](https://docs.renovatebot.com/docker/) - The same update PRs, for `compose.yaml` image tags.
+- [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Node.js CLI, GitHub Action, and Dev Container Feature comparing normalized Docker Compose JSON snapshots before moving a stack.
 
 **In the wild**
 
