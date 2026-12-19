@@ -78,6 +78,7 @@ flowchart LR
 - [quantized.uk VRAM Calculator](https://quantized.uk/tools/vram-calc/) - Browser estimate of VRAM for a local LLM by GGUF file bytes, KV cache type (f16, q8_0, q4_0) and context length, including MoE expert offload and multi-GPU splits.
 - [What LLM can my GPU run?](https://kextcache.com/what-llm-can-my-gpu-run/) - Sort 22 open models by VRAM, RAM and context into fits, partial offload or won't run, with speeds measured on an 8 GB RX 5700 XT where available.
 - [CheapVRAM](https://cheapvram.com) - Track shipped eBay $/GB VRAM, ECC server memory, enterprise SAS/NVMe drives, and 1L Mini-PCs across US, AU, and UK.
+- [Tested Report NAS RAID Calculator](https://testedreport.com/tools/nas-raid-calculator) - Visual 2–8 bay planner for UGREEN NASync, Synology and TrueNAS: RAID 0/1/5/6/10 and ZFS RAIDZ usable space in TB and TiB, plus estimated UPS runtime for the array.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
 
