@@ -72,6 +72,7 @@ flowchart LR
 - [Sharpest system builder](https://sharpest.ai/build) - Price a home server, NAS or mini PC parts list from current new and used eBay listings.
 - [Used gaming PC handover checklist](https://www.ministryofgaming.com/blog/buying-a-used-gaming-pc) - Check the installed parts, test a used desktop during pickup, and price missing hardware before you pay.
 - [Homelab Power & Cost Calculator](https://techfuelhq.com/tools/power-cost-calculator/) - Estimate monthly, annual, and three-year electricity cost from device idle/load watts and local tariff.
+- [Tested Report UPS Runtime Calculator](https://testedreport.com/tools/ups-runtime-calculator) - Estimate UPS runtime from load watts across 600VA–3000VA lead-acid units vs 2048Wh/3840Wh LiFePO4 backup, with device presets and shareable links.
 - [PrintableRacks](https://printableracks.com) - Plan a 10-inch mini rack in 3D and check that switches, mini PCs, and shelves fit the frame before buying or printing.
 - [Starry Hope Mini PC Comparison Chart](https://www.starryhope.com/minipcs/minipc-comparison-chart/) - Sort and filter about 390 mini PCs by CPU, PassMark CPU Mark, memory, storage, and ports.
 - [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Estimate the VRAM or RAM an Ollama model needs by quantization and context length before choosing a GPU or RAM size.
