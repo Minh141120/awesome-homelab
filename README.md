@@ -80,6 +80,7 @@ flowchart LR
 - [CheapVRAM](https://cheapvram.com) - Track shipped eBay $/GB VRAM, ECC server memory, enterprise SAS/NVMe drives, and 1L Mini-PCs across US, AU, and UK.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
+- [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) - Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and why the link stays at 6 Gb/s.
 
 ## 01 Infrastructure
 
