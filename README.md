@@ -312,6 +312,7 @@ flowchart LR
 - [just](https://just.systems) - Command runner for repeatable ops tasks.
 - [Task](https://taskfile.dev) - YAML-based task runner, common in older home-ops repos.
 - [shuntman](https://github.com/shuntman/shuntman) - Self-hosted GitHub Actions runners for private repositories on the Macs and Linux machines you already own, one throwaway container per job, with a fallback to GitHub-hosted runners.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 
 **In the wild**
 
