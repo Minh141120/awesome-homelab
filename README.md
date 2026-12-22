@@ -226,6 +226,7 @@ flowchart LR
 **Read**
 
 - [Headscale: run your own Tailscale control plane](https://www.grep.tips/articles/headscale)
+- [NetBird VPN 2026: free cloud limits and self-hosting on a VPS](https://www.vpnsmith.com/en/blog/netbird-self-host-2026)
 - [Mini DC UPS vs AC UPS for ONT and router backup](https://outagefieldguide.com/compare/mini-dc-ups-vs-ac-ups-for-ont-and-router-backup/)
 
 ## 06 Storage
