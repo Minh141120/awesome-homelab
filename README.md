@@ -136,6 +136,7 @@ flowchart LR
 - [k3s](https://docs.k3s.io) - Lightweight Kubernetes for any Linux host.
 - [timothystewart6/k3s-ansible](https://github.com/timothystewart6/k3s-ansible) - HA k3s with kube-vip and MetalLB.
 - [kind](https://github.com/kubernetes-sigs/kind) - Throwaway local clusters for testing manifests.
+- [Kubernetes IP Calculator](https://jhooq.com/tools/kubernetes-ip-calculator/) - Browser calculator that sizes the pod CIDR, node network and MetalLB pool for kubeadm, Talos and RKE2 clusters with Flannel, Calico or Cilium.
 
 **In the wild**
 
