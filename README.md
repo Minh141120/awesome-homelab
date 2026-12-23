@@ -109,6 +109,7 @@ flowchart LR
 - [vz](https://github.com/rayanparsa/vz) - Declarative VM and network labs on macOS from one YAML file, built on Apple's Virtualization framework.
 - [ZeroLog Migrate](https://github.com/ZerologCH/zerolog-migrate) - VMware ESXi-to-Proxmox VE migration toolkit with an offline WebAssembly planner and a local Rust runner for cold and CBT warm migrations.
 - [MyXterm](https://github.com/adramelech/MyXterm) - Open-source SSH, SFTP, RDP and VNC client with a session manager and per-command approval for its MCP server, for reaching homelab hosts.
+- [ShellLeap](https://github.com/shareefsakk2/shellleap) - Open-source SSH and SFTP desktop client for Linux, Windows and macOS, with jump hosts, port forwarding and a built-in MCP server.
 
 **In the wild**
 
