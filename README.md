@@ -287,6 +287,7 @@ flowchart LR
 - [EnvMap](https://github.com/ammar-hassoun/envmap) - Self-hosted web UI for several Kubernetes clusters with pods, events, logs, a kubectl console and certificate expiry tracking, installed with Helm or Docker Compose.
 - [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - Dashboard for mixed hosts over SSH: per-GPU utilization and VRAM, containers, disks, power cost, and a read-only MCP endpoint for AI agents.
 - [Nightbell](https://github.com/riveerxd/nightbell) - Android uptime monitor that polls HTTP, ping, TCP, UDP, Prometheus, Alertmanager, and IMAP locally with no server or account, waking the phone with a full-screen alarm.
+- [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Internet latency and packet loss monitoring built on SmokePing, with Grafana dashboards and alerts, run with Docker Compose on a Raspberry Pi or a Linux host.
 
 **In the wild**
 
