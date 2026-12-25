@@ -113,6 +113,7 @@ flowchart LR
 - [MyXterm](https://github.com/adramelech/MyXterm) - Open-source SSH, SFTP, RDP and VNC client with a session manager and per-command approval for its MCP server, for reaching homelab hosts.
 - [ShellLeap](https://github.com/shareefsakk2/shellleap) - Open-source SSH and SFTP desktop client for Linux, Windows and macOS, with jump hosts, port forwarding and a built-in MCP server.
 - [Spug](https://github.com/openspug/spug) - Self-hosted web UI for grouping Linux hosts, running batch SSH commands, and opening browser terminals.
+- [HomeCloud](https://github.com/solinode/homecloud) - Self-hosted server with AWS-compatible APIs (S3, EC2, RDS, Lambda and others) on Docker, managed with OpenTofu, Terraform or the AWS CLI.
 
 **In the wild**
 
