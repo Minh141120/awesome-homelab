@@ -235,6 +235,7 @@ flowchart LR
 - [Headscale: run your own Tailscale control plane](https://www.grep.tips/articles/headscale)
 - [NetBird VPN 2026: free cloud limits and self-hosting on a VPS](https://www.vpnsmith.com/en/blog/netbird-self-host-2026)
 - [WireGuard behind CGNAT: why inbound fails and how to fix it with a VPS relay](https://www.vpnsmith.com/en/blog/wireguard-behind-cgnat)
+- [Pangolin vs Cloudflare Tunnel: who owns the exit point](https://www.vpnsmith.com/en/blog/pangolin-vs-cloudflare-tunnel-2026)
 - [Mini DC UPS vs AC UPS for ONT and router backup](https://outagefieldguide.com/compare/mini-dc-ups-vs-ac-ups-for-ont-and-router-backup/)
 - [A private CA in an afternoon](https://blog.trstctl.com/a-private-ca-in-an-afternoon)
 
