@@ -85,6 +85,7 @@ flowchart LR
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
 - [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) - Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and why the link stays at 6 Gb/s.
 - [Headless mini PC wiring guide](https://raydeoliveira.github.io/scoop-hardware/mini-pc.html) - See a mini PC’s boot screen on a laptop with an HDMI capture card and connect a keyboard to the right machine.
+- [The KVM that may already be in your used office PC](https://kvmate.s7i.dev/built-in-kvm) - How to check a used business PC for Intel AMT before you buy, what its remote screen can and can't do, and how to use it safely.
 - [SpotVPS](https://spotvps.com) - Compare monthly prices of VPS and dedicated servers side by side, with each price re-read from the provider's own site every week.
 - [VPNSmith VPS Price Index](https://www.vpnsmith.com/en/tools/vps-price-tracker) - Entry monthly price of 15 VPS providers, re-read each morning from their public pricing pages or APIs, with the first reading and the change since. Some provider links are affiliate links.
 
