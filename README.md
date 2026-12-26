@@ -298,6 +298,10 @@ flowchart LR
 - **onedr0p** — [o11y/](https://github.com/onedr0p/home-ops/tree/main/kubernetes/apps/o11y)
 - **bjw-s** — [gatus/](https://github.com/bjw-s-labs/home-ops/tree/main/kubernetes/apps/observability/gatus)
 
+**Read**
+
+- [How to choose disk, memory and CPU limits for a server](https://upwatchly.com/blog/server-alert-limits/) - Calculate a disk alert threshold from daily growth and the time you need to respond.
+
 ## 08 Identity
 
 `kubernetes/apps/security/` · One login for every app, ideally with passkeys.
