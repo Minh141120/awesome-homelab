@@ -282,6 +282,7 @@ flowchart LR
 - [Homepage](https://gethomepage.dev) - Dashboard with service widgets and Kubernetes discovery.
 - [unlisted](https://github.com/kd-011/unlisted) - Compares a registry of the services you run with what cloudflared, Caddy, nginx, Docker and listening ports expose.
 - [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local, consent-first audit of what smart home devices on your own network send, with per-device grades and HTML reports.
+- [Ghostwall](https://github.com/TRXAlpha/ghostwall) - Reads AdGuard Home or Pi-hole query logs and alerts on patterns such as DNS tunnelling, beacons, and bursts of random-looking domains.
 - [Homepad](https://github.com/finish06/homepad) - Multi-user start page with live status from Gatus.
 - [SolidPing](https://github.com/fclairamb/solidping) - Uptime monitoring with status pages and heartbeat checks, packaged as an OCI Helm chart with an optional CloudNativePG database.
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Website uptime and response-time monitoring with TLS and domain expiry checks and public status pages.
