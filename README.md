@@ -360,6 +360,7 @@ flowchart LR
 | [Ollama](https://ollama.com)                                    | Run LLMs locally                      | [kubesearch](https://kubesearch.dev/hr/ghcr.io-bjw-s-labs-charts-app-template-ollama)                                                                                                                |
 | [n8n](https://n8n.io)                                           | Workflow automation                   | [kubesearch](https://kubesearch.dev/hr/ghcr.io-bjw-s-labs-charts-app-template-n8n) · [xunholy](https://github.com/xunholy/k8s-gitops/tree/main/kubernetes/apps/base/ai-system/n8n)                   |
 | [Thingport](https://www.thingport.net)                          | 3D print model library                | [alexlebens](https://github.com/alexlebens/infrastructure/tree/main/clusters/cl01tl/helm/thingport)                                                                                                  |
+| [BharatBox](https://github.com/itspsr/bharatbox) | Self-hosted Google Photos/Drive alternative for families on an old laptop (AGPL, beta) | — |
 
 **More apps**
 
