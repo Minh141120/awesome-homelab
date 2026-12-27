@@ -221,6 +221,7 @@ flowchart LR
 - [Blocky](https://0xerr0r.github.io/blocky/) - Stateless DNS proxy and ad-blocker that suits Kubernetes.
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ad and tracker blocking DNS.
 - [Pi-hole](https://pi-hole.net) - DNS sinkhole for ad blocking.
+- [Holeberry](https://github.com/pedrovieira/Holeberry) - macOS menu bar app that monitors and controls Pi-hole.
 
 **In the wild**
 
