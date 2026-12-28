@@ -81,6 +81,7 @@ flowchart LR
 - [CheapVRAM](https://cheapvram.com) - Track shipped eBay $/GB VRAM, ECC server memory, enterprise SAS/NVMe drives, and 1L Mini-PCs across US, AU, and UK.
 - [Tested Report NAS RAID Calculator](https://testedreport.com/tools/nas-raid-calculator) - Visual 2–8 bay planner for UGREEN NASync, Synology and TrueNAS: RAID 0/1/5/6/10 and ZFS RAIDZ usable space in TB and TiB, plus estimated UPS runtime for the array.
 - [ZFS RAID Calculator](https://ctkconnect.com/tools/zfs-raid-calculator) - Estimate usable space for RAIDZ and mirror pools, including RAIDZ padding, slop space and block size, with the formulas published on GitHub.
+- [SiliconSlap NAS Drive Failure Calculator](https://siliconslap.com/nas-hard-drives/chance-of-failure) - Estimate the chance that at least one of 1 to 24 drives fails within a year, from Backblaze's failure counts for 27 models.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
 - [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) - Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and why the link stays at 6 Gb/s.
