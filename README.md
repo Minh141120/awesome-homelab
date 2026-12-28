@@ -292,6 +292,7 @@ flowchart LR
 - [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - Dashboard for mixed hosts over SSH: per-GPU utilization and VRAM, containers, disks, power cost, and a read-only MCP endpoint for AI agents.
 - [Nightbell](https://github.com/riveerxd/nightbell) - Android uptime monitor that polls HTTP, ping, TCP, UDP, Prometheus, Alertmanager, and IMAP locally with no server or account, waking the phone with a full-screen alarm.
 - [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Internet latency and packet loss monitoring built on SmokePing, with Grafana dashboards and alerts, run with Docker Compose on a Raspberry Pi or a Linux host.
+- [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose stack for a single host with Prometheus, Loki, Tempo, Alloy, and Grafana, including ready-made dashboards and an OpenTelemetry endpoint for metrics, logs, and traces.
 
 **In the wild**
 
