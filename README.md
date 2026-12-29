@@ -82,6 +82,7 @@ flowchart LR
 - [Tested Report NAS RAID Calculator](https://testedreport.com/tools/nas-raid-calculator) - Visual 2–8 bay planner for UGREEN NASync, Synology and TrueNAS: RAID 0/1/5/6/10 and ZFS RAIDZ usable space in TB and TiB, plus estimated UPS runtime for the array.
 - [ZFS RAID Calculator](https://ctkconnect.com/tools/zfs-raid-calculator) - Estimate usable space for RAIDZ and mirror pools, including RAIDZ padding, slop space and block size, with the formulas published on GitHub.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
+- [EIA-310 Rack Fit Calculator](https://github.com/BayProto/rack-fit-calculator) - Open-source 10-inch and 19-inch rack clearance checker for mini PCs and switches.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
 - [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) - Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and why the link stays at 6 Gb/s.
 - [Headless mini PC wiring guide](https://raydeoliveira.github.io/scoop-hardware/mini-pc.html) - See a mini PC’s boot screen on a laptop with an HDMI capture card and connect a keyboard to the right machine.
