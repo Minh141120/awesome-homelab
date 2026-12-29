@@ -112,6 +112,7 @@ flowchart LR
 - [ZeroLog Migrate](https://github.com/ZerologCH/zerolog-migrate) - VMware ESXi-to-Proxmox VE migration toolkit with an offline WebAssembly planner and a local Rust runner for cold and CBT warm migrations.
 - [MyXterm](https://github.com/adramelech/MyXterm) - Open-source SSH, SFTP, RDP and VNC client with a session manager and per-command approval for its MCP server, for reaching homelab hosts.
 - [ShellLeap](https://github.com/shareefsakk2/shellleap) - Open-source SSH and SFTP desktop client for Linux, Windows and macOS, with jump hosts, port forwarding and a built-in MCP server.
+- [Trace Engine](https://github.com/YourTraceApps/trace-engine) - Open-source app that connects Linux servers, Macs and Windows PCs so desktop apps, batch jobs and AI models can run on another machine.
 - [Spug](https://github.com/openspug/spug) - Self-hosted web UI for grouping Linux hosts, running batch SSH commands, and opening browser terminals.
 
 **In the wild**
