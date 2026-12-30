@@ -113,6 +113,7 @@ flowchart LR
 - [MyXterm](https://github.com/adramelech/MyXterm) - Open-source SSH, SFTP, RDP and VNC client with a session manager and per-command approval for its MCP server, for reaching homelab hosts.
 - [ShellLeap](https://github.com/shareefsakk2/shellleap) - Open-source SSH and SFTP desktop client for Linux, Windows and macOS, with jump hosts, port forwarding and a built-in MCP server.
 - [Spug](https://github.com/openspug/spug) - Self-hosted web UI for grouping Linux hosts, running batch SSH commands, and opening browser terminals.
+- [Conn3x](https://conn3x.org) - OpenTofu fork that also configures hosts over SSH, such as packages, files, services and users, in the same plan and state as the VMs.
 
 **In the wild**
 
