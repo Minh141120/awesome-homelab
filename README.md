@@ -306,6 +306,7 @@ flowchart LR
 - [Herald](https://github.com/iwinties/herald) - Local-network TV overlay receiver for Home Assistant, MQTT, ntfy, and live camera alerts on Android TV, Google TV, Fire TV, LG webOS, and Samsung Tizen.
 - [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) - Send container events from a Docker host to Telegram, tagged by host, image and container.
 - [tcpcat](https://github.com/NycolazSec/tcpcat) - Port scanner that compares what answers from outside with a YAML policy kept in Git, exits with an error in CI when another TCP port is reachable, and says how to close it.
+- [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose stack for a single host with Prometheus, Loki, Tempo, Alloy, and Grafana, including ready-made dashboards and an OpenTelemetry endpoint for metrics, logs, and traces.
 
 **In the wild**
 
