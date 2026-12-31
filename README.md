@@ -376,6 +376,7 @@ flowchart LR
 - [Komodo](https://github.com/moghtech/komodo) - Build and deploy Compose stacks across many servers from Git.
 - [Renovate for Docker](https://docs.renovatebot.com/docker/) - The same update PRs, for `compose.yaml` image tags.
 - [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Node.js CLI, GitHub Action, and Dev Container Feature comparing normalized Docker Compose JSON snapshots before moving a stack.
+- [Changeover](https://github.com/upWatchly/changeover) - Roll out Compose services behind Traefik with health checks and grouped rollback.
 
 **In the wild**
 
