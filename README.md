@@ -86,6 +86,7 @@ flowchart LR
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
 - [EIA-310 Rack Fit Calculator](https://github.com/BayProto/rack-fit-calculator) - Open-source 10-inch and 19-inch rack clearance checker for mini PCs and switches.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
+- [Gearome](https://gearome.com) - Plan a 19-inch rack or wall cabinet by model around the equipment you own, and check depth, weight, and power against the makers' published figures.
 - [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) - Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and why the link stays at 6 Gb/s.
 - [Headless mini PC wiring guide](https://raydeoliveira.github.io/scoop-hardware/mini-pc.html) - See a mini PC’s boot screen on a laptop with an HDMI capture card and connect a keyboard to the right machine.
 - [The KVM that may already be in your used office PC](https://kvmate.s7i.dev/built-in-kvm) - How to check a used business PC for Intel AMT before you buy, what its remote screen can and can't do, and how to use it safely.
