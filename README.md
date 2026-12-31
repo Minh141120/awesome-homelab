@@ -93,6 +93,7 @@ flowchart LR
 - [SpotVPS](https://spotvps.com) - Compare monthly prices of VPS and dedicated servers side by side, with each price re-read from the provider's own site every week.
 - [VPNSmith VPS Price Index](https://www.vpnsmith.com/en/tools/vps-price-tracker) - Entry monthly price of 15 VPS providers, re-read each morning from their public pricing pages or APIs, with the first reading and the change since. Some provider links are affiliate links.
 - [RunAHomeLab 10-Inch Rack Builder](https://runahomelab.com/rack-builder/) - Plan 4U–12U 10-inch mini racks in 3D with shelf depth, U-height, cable clearance checks, and downloadable CC BY 4.0 Build123d STL/STEP mounts. Some hardware links are affiliate links.
+- [gear.casa](https://gear.casa/server) - Compare current eBay asking prices for used servers, RAM, drives, HBAs, NICs, switches, and UPS units by exact model.
 
 ## 01 Infrastructure
 
