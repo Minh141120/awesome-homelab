@@ -219,6 +219,7 @@ flowchart LR
 - [Zorven](https://github.com/tkodcumpeg4/zorven) - Self-hostable reverse proxy and outbound tunnel for exposing homelab services behind CGNAT.
 - [rfrp](https://github.com/HuChengSheng/rfrp) - Rust reverse proxy for NAT traversal with frp interoperability and a native mode with TLS 1.3 and automatic compression.
 - [WireGuard](https://www.wireguard.com) - Fast, modern VPN protocol.
+- [wgrest](https://github.com/suquant/wgrest) - Web UI and REST API for a WireGuard server on Linux or OpenWrt.
 - [OPNsense](https://opnsense.org) - Open-source firewall and router.
 - [pfSense CE](https://www.pfsense.org) - FreeBSD-based firewall and router.
 - [Blocky](https://0xerr0r.github.io/blocky/) - Stateless DNS proxy and ad-blocker that suits Kubernetes.
