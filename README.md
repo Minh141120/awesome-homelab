@@ -304,6 +304,7 @@ flowchart LR
 - [Nightbell](https://github.com/riveerxd/nightbell) - Android uptime monitor that polls HTTP, ping, TCP, UDP, Prometheus, Alertmanager, and IMAP locally with no server or account, waking the phone with a full-screen alarm.
 - [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Internet latency and packet loss monitoring built on SmokePing, with Grafana dashboards and alerts, run with Docker Compose on a Raspberry Pi or a Linux host.
 - [Herald](https://github.com/iwinties/herald) - Local-network TV overlay receiver for Home Assistant, MQTT, ntfy, and live camera alerts on Android TV, Google TV, Fire TV, LG webOS, and Samsung Tizen.
+- [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) - Send container events from a Docker host to Telegram, tagged by host, image and container.
 
 **In the wild**
 
