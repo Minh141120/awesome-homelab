@@ -308,6 +308,7 @@ flowchart LR
 - [tcpcat](https://github.com/NycolazSec/tcpcat) - Port scanner that compares what answers from outside with a YAML policy kept in Git, exits with an error in CI when another TCP port is reachable, and says how to close it.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose stack for a single host with Prometheus, Loki, Tempo, Alloy, and Grafana, including ready-made dashboards and an OpenTelemetry endpoint for metrics, logs, and traces.
 - [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js tool for viewing live logs, listening ports, processes, resource usage, and SQLite files in a read-only local web UI.
+- [NetCockpit](https://github.com/B2ZO0/netcockpit) - Read-only cockpit that discovers a network, maps it live and shows which devices would go offline if one failed, on top of Prometheus, Grafana, and Loki.
 
 **In the wild**
 
