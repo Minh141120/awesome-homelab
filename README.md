@@ -124,6 +124,7 @@ flowchart LR
 - [Trace Engine](https://github.com/YourTraceApps/trace-engine) - Open-source app that connects Linux servers, Macs and Windows PCs so desktop apps, batch jobs and AI models can run on another machine.
 - [Spug](https://github.com/openspug/spug) - Self-hosted web UI for grouping Linux hosts, running batch SSH commands, and opening browser terminals.
 - [Conn3x](https://conn3x.org) - OpenTofu fork that also configures hosts over SSH, such as packages, files, services and users, in the same plan and state as the VMs.
+- [HomeCloud](https://github.com/solinode/homecloud) - Self-hosted server with AWS-compatible APIs (S3, EC2, RDS, Lambda and others) on Docker, managed with OpenTofu, Terraform or the AWS CLI.
 
 **In the wild**
 
