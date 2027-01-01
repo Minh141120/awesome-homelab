@@ -73,6 +73,8 @@ flowchart LR
 - [Used gaming PC handover checklist](https://www.ministryofgaming.com/blog/buying-a-used-gaming-pc) - Check the installed parts, test a used desktop during pickup, and price missing hardware before you pay.
 - [Homelab Power & Cost Calculator](https://techfuelhq.com/tools/power-cost-calculator/) - Estimate monthly, annual, and three-year electricity cost from device idle/load watts and local tariff.
 - [Tested Report UPS Runtime Calculator](https://testedreport.com/tools/ups-runtime-calculator) - Estimate UPS runtime from load watts across 600VA–3000VA lead-acid units vs 2048Wh/3840Wh LiFePO4 backup, with device presets and shareable links.
+- [GaugeCalc PoE Budget Calculator](https://gaugecalc.com/tools/poe-budget-calculator) - Check a switch's PoE power budget and port count against cameras, access points and other devices, with adjustable headroom and optional cable loss.
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) - Size a home generator for an outage from appliance running watts plus the single largest motor-start surge, with propane derating.
 - [PrintableRacks](https://printableracks.com) - Plan a 10-inch mini rack in 3D and check that switches, mini PCs, and shelves fit the frame before buying or printing.
 - [Starry Hope Mini PC Comparison Chart](https://www.starryhope.com/minipcs/minipc-comparison-chart/) - Sort and filter about 390 mini PCs by CPU, PassMark CPU Mark, memory, storage, and ports.
 - [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Estimate the VRAM or RAM an Ollama model needs by quantization and context length before choosing a GPU or RAM size.
@@ -81,12 +83,18 @@ flowchart LR
 - [CheapVRAM](https://cheapvram.com) - Track shipped eBay $/GB VRAM, ECC server memory, enterprise SAS/NVMe drives, and 1L Mini-PCs across US, AU, and UK.
 - [Tested Report NAS RAID Calculator](https://testedreport.com/tools/nas-raid-calculator) - Visual 2–8 bay planner for UGREEN NASync, Synology and TrueNAS: RAID 0/1/5/6/10 and ZFS RAIDZ usable space in TB and TiB, plus estimated UPS runtime for the array.
 - [ZFS RAID Calculator](https://ctkconnect.com/tools/zfs-raid-calculator) - Estimate usable space for RAIDZ and mirror pools, including RAIDZ padding, slop space and block size, with the formulas published on GitHub.
+- [SiliconSlap NAS Drive Failure Calculator](https://siliconslap.com/nas-hard-drives/chance-of-failure) - Estimate the chance that at least one of 1 to 24 drives fails within a year, from Backblaze's failure counts for 27 models.
 - [MiniRackBuilder](https://minirackbuilder.com) - Plan 10-inch mini server racks with scale-accurate front, rear, and side-profile depth checks, cabling, power/PoE budgets.
+- [EIA-310 Rack Fit Calculator](https://github.com/BayProto/rack-fit-calculator) - Open-source 10-inch and 19-inch rack clearance checker for mini PCs and switches.
 - [TheOneFile](https://therecanonlybe.one/) - Draw network and rack diagrams, 1U to 100U front and rear, in a single offline HTML file that saves into itself.
+- [Gearome](https://gearome.com) - Plan a 19-inch rack or wall cabinet by model around the equipment you own, and check depth, weight, and power against the makers' published figures.
 - [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) - Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and why the link stays at 6 Gb/s.
 - [Headless mini PC wiring guide](https://raydeoliveira.github.io/scoop-hardware/mini-pc.html) - See a mini PC’s boot screen on a laptop with an HDMI capture card and connect a keyboard to the right machine.
+- [The KVM that may already be in your used office PC](https://kvmate.s7i.dev/built-in-kvm) - How to check a used business PC for Intel AMT before you buy, what its remote screen can and can't do, and how to use it safely.
 - [SpotVPS](https://spotvps.com) - Compare monthly prices of VPS and dedicated servers side by side, with each price re-read from the provider's own site every week.
 - [VPNSmith VPS Price Index](https://www.vpnsmith.com/en/tools/vps-price-tracker) - Entry monthly price of 15 VPS providers, re-read each morning from their public pricing pages or APIs, with the first reading and the change since. Some provider links are affiliate links.
+- [RunAHomeLab 10-Inch Rack Builder](https://runahomelab.com/rack-builder/) - Plan 4U–12U 10-inch mini racks in 3D with shelf depth, U-height, cable clearance checks, and downloadable CC BY 4.0 Build123d STL/STEP mounts. Some hardware links are affiliate links.
+- [gear.casa](https://gear.casa/server) - Compare current eBay asking prices for used servers, RAM, drives, HBAs, NICs, switches, and UPS units by exact model.
 
 ## 01 Infrastructure
 
@@ -113,6 +121,7 @@ flowchart LR
 - [MyXterm](https://github.com/adramelech/MyXterm) - Open-source SSH, SFTP, RDP and VNC client with a session manager and per-command approval for its MCP server, for reaching homelab hosts.
 - [ShellLeap](https://github.com/shareefsakk2/shellleap) - Open-source SSH and SFTP desktop client for Linux, Windows and macOS, with jump hosts, port forwarding and a built-in MCP server.
 - [Spug](https://github.com/openspug/spug) - Self-hosted web UI for grouping Linux hosts, running batch SSH commands, and opening browser terminals.
+- [Conn3x](https://conn3x.org) - OpenTofu fork that also configures hosts over SSH, such as packages, files, services and users, in the same plan and state as the VMs.
 
 **In the wild**
 
@@ -216,12 +225,14 @@ flowchart LR
 - [Zorven](https://github.com/tkodcumpeg4/zorven) - Self-hostable reverse proxy and outbound tunnel for exposing homelab services behind CGNAT.
 - [rfrp](https://github.com/HuChengSheng/rfrp) - Rust reverse proxy for NAT traversal with frp interoperability and a native mode with TLS 1.3 and automatic compression.
 - [WireGuard](https://www.wireguard.com) - Fast, modern VPN protocol.
+- [wgrest](https://github.com/suquant/wgrest) - Web UI and REST API for a WireGuard server on Linux or OpenWrt.
 - [OPNsense](https://opnsense.org) - Open-source firewall and router.
 - [pfSense CE](https://www.pfsense.org) - FreeBSD-based firewall and router.
 - [Blocky](https://0xerr0r.github.io/blocky/) - Stateless DNS proxy and ad-blocker that suits Kubernetes.
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ad and tracker blocking DNS.
 - [Pi-hole](https://pi-hole.net) - DNS sinkhole for ad blocking.
 - [Charon](https://github.com/StyxWorks/charon) - Self-hosted reverse proxy manager built on Caddy with a web UI, automatic HTTPS, Docker container discovery, WAF, and CrowdSec IDS.
+- [Holeberry](https://github.com/pedrovieira/Holeberry) - macOS menu bar app that monitors and controls Pi-hole.
 
 **In the wild**
 
@@ -283,6 +294,7 @@ flowchart LR
 - [Homepage](https://gethomepage.dev) - Dashboard with service widgets and Kubernetes discovery.
 - [unlisted](https://github.com/kd-011/unlisted) - Compares a registry of the services you run with what cloudflared, Caddy, nginx, Docker and listening ports expose.
 - [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local, consent-first audit of what smart home devices on your own network send, with per-device grades and HTML reports.
+- [Ghostwall](https://github.com/TRXAlpha/ghostwall) - Reads AdGuard Home or Pi-hole query logs and alerts on patterns such as DNS tunnelling, beacons, and bursts of random-looking domains.
 - [Homepad](https://github.com/finish06/homepad) - Multi-user start page with live status from Gatus.
 - [SolidPing](https://github.com/fclairamb/solidping) - Uptime monitoring with status pages and heartbeat checks, packaged as an OCI Helm chart with an optional CloudNativePG database.
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Website uptime and response-time monitoring with TLS and domain expiry checks and public status pages.
@@ -293,6 +305,12 @@ flowchart LR
 - [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - Dashboard for mixed hosts over SSH: per-GPU utilization and VRAM, containers, disks, power cost, and a read-only MCP endpoint for AI agents.
 - [Nightbell](https://github.com/riveerxd/nightbell) - Android uptime monitor that polls HTTP, ping, TCP, UDP, Prometheus, Alertmanager, and IMAP locally with no server or account, waking the phone with a full-screen alarm.
 - [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Internet latency and packet loss monitoring built on SmokePing, with Grafana dashboards and alerts, run with Docker Compose on a Raspberry Pi or a Linux host.
+- [Herald](https://github.com/iwinties/herald) - Local-network TV overlay receiver for Home Assistant, MQTT, ntfy, and live camera alerts on Android TV, Google TV, Fire TV, LG webOS, and Samsung Tizen.
+- [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) - Send container events from a Docker host to Telegram, tagged by host, image and container.
+- [tcpcat](https://github.com/NycolazSec/tcpcat) - Port scanner that compares what answers from outside with a YAML policy kept in Git, exits with an error in CI when another TCP port is reachable, and says how to close it.
+- [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose stack for a single host with Prometheus, Loki, Tempo, Alloy, and Grafana, including ready-made dashboards and an OpenTelemetry endpoint for metrics, logs, and traces.
+- [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js tool for viewing live logs, listening ports, processes, resource usage, and SQLite files in a read-only local web UI.
+- [NetCockpit](https://github.com/B2ZO0/netcockpit) - Read-only cockpit that discovers a network, maps it live and shows which devices would go offline if one failed, on top of Prometheus, Grafana, and Loki.
 
 **In the wild**
 
@@ -373,6 +391,7 @@ flowchart LR
 - [Komodo](https://github.com/moghtech/komodo) - Build and deploy Compose stacks across many servers from Git.
 - [Renovate for Docker](https://docs.renovatebot.com/docker/) - The same update PRs, for `compose.yaml` image tags.
 - [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Node.js CLI, GitHub Action, and Dev Container Feature comparing normalized Docker Compose JSON snapshots before moving a stack.
+- [Changeover](https://github.com/upWatchly/changeover) - Roll out Compose services behind Traefik with health checks and grouped rollback.
 
 **In the wild**
 
@@ -406,6 +425,7 @@ The best documentation in this hobby is other people's Git history. Start where 
 | [ryan4yin/nix-config](https://github.com/ryan4yin/nix-config)                                               | Nix                                           | Multi-host flake configuration                                                                                                                                                                                                  |
 | [EmergentMind/nix-config](https://github.com/EmergentMind/nix-config)                                       | Nix                                           | Multi-host NixOS configuration                                                                                                                                                                                                  |
 | [bradfitz/homelab](https://github.com/bradfitz/homelab)                                                     | Notes                                         | Design notes from Tailscale's Brad Fitzpatrick (2020)                                                                                                                                                                           |
+| [mshew001/private-ai-server-starter](https://github.com/mshew001/private-ai-server-starter)                 | Docker Compose                                | [`docker-compose.yml`](https://github.com/mshew001/private-ai-server-starter/blob/main/docker-compose.yml)                                                                                                                      |
 
 Find more on [kubesearch.dev](https://kubesearch.dev), which indexes hundreds of home-ops repos.
 
