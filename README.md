@@ -236,6 +236,7 @@ flowchart LR
 - [Blocky](https://0xerr0r.github.io/blocky/) - Stateless DNS proxy and ad-blocker that suits Kubernetes.
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ad and tracker blocking DNS.
 - [Pi-hole](https://pi-hole.net) - DNS sinkhole for ad blocking.
+- [Net Labs Home](https://protagonistlabs.app/netlabs-home/) - DNS filter for a home network with per-device profiles, blocked services, hours without internet and safe search.
 - [Charon](https://github.com/StyxWorks/charon) - Self-hosted reverse proxy manager built on Caddy with a web UI, automatic HTTPS, Docker container discovery, WAF, and CrowdSec IDS.
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - macOS menu bar app that monitors and controls Pi-hole.
 
