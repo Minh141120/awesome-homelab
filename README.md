@@ -66,6 +66,7 @@ flowchart LR
 - [Project TinyMiniMicro](https://www.servethehome.com/introducing-project-tinyminimicro-home-lab-revolution/) - 1L business mini PCs as homelab nodes.
 - [ServeTheHome](https://www.servethehome.com) - Reviews of servers, mini PCs, and networking gear.
 - [geerlingguy/mini-rack](https://github.com/geerlingguy/mini-rack) - Builds and parts for 10-inch mini racks.
+- [10-Inch Rack 1U Vented Shelf](https://www.printables.com/model/1986144-10-inch-rack-1u-vented-shelf-220-mm-beds-no-suppor) - Free printable 1U shelf for 10-inch mini racks, sized for 220mm beds with no supports; creator-submitted, AI-assisted design with render preview, not yet test-printed.
 - [geerlingguy/sbc-reviews](https://github.com/geerlingguy/sbc-reviews) - Benchmarks and power data for single-board computers.
 - [Matt Gadient: 7 W Idle Server](https://mattgadient.com/7-watts-idle-on-intel-12th-13th-gen-the-foundation-for-building-a-low-power-server-nas) - Low-power build guide covering C-states and ASPM.
 - [Powertop](https://wiki.archlinux.org/title/Powertop) - Diagnose and tune idle power consumption.
