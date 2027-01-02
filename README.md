@@ -96,6 +96,7 @@ flowchart LR
 - [RunAHomeLab 10-Inch Rack Builder](https://runahomelab.com/rack-builder/) - Plan 4U–12U 10-inch mini racks in 3D with shelf depth, U-height, cable clearance checks, and downloadable CC BY 4.0 Build123d STL/STEP mounts. Some hardware links are affiliate links.
 - [gear.casa](https://gear.casa/server) - Compare current eBay asking prices for used servers, RAM, drives, HBAs, NICs, switches, and UPS units by exact model.
 - [Infracircle](https://infracircle.dev/servers) - One sortable table of dedicated and bare metal server offers, with monthly price, CPU, RAM, disks and location, refreshed daily.
+- [All Server Prices](https://allserverprices.com) - Filter VPS, dedicated and GPU server offers from 8,000+ hosting providers by price, CPU, RAM, disk and country, with prices re-read daily from the providers' own sites.
 
 ## 01 Infrastructure
 
