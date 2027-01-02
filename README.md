@@ -298,6 +298,7 @@ flowchart LR
 - [kromgo](https://github.com/home-operations/kromgo) - README badges from PromQL queries.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Uptime monitoring with a web UI.
 - [Homepage](https://gethomepage.dev) - Dashboard with service widgets and Kubernetes discovery.
+- [BestNav](https://github.com/860016/bestnav) - Modern self-hosted NAS navigation dashboard and system monitoring panel with Docker support and multi-theme UI.
 - [unlisted](https://github.com/kd-011/unlisted) - Compares a registry of the services you run with what cloudflared, Caddy, nginx, Docker and listening ports expose.
 - [iotaudit](https://github.com/emirmrkaljevic/iotaudit) - Local, consent-first audit of what smart home devices on your own network send, with per-device grades and HTML reports.
 - [Ghostwall](https://github.com/TRXAlpha/ghostwall) - Reads AdGuard Home or Pi-hole query logs and alerts on patterns such as DNS tunnelling, beacons, and bursts of random-looking domains.
