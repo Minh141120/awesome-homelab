@@ -225,6 +225,7 @@ flowchart LR
 - [Rayfish](https://rayfish.xyz) - Peer-to-peer mesh VPN over iroh with DHT discovery and Magic DNS, requiring no account or control server.
 - [Pangolin](https://github.com/fosrl/pangolin) - Self-hosted tunneled reverse proxy with SSO.
 - [Corvus](https://github.com/corvus-gateway/corvus) - Reverse proxy with a web console, Let's Encrypt, WAF rules and automatic IP bans.
+- [Aegis WAF](https://github.com/nextgridit-team/Aegis-WAF) - Self-hosted web application firewall and reverse proxy with OWASP CRS rules, automatic HTTPS and a web dashboard.
 - [Zorven](https://github.com/tkodcumpeg4/zorven) - Self-hostable reverse proxy and outbound tunnel for exposing homelab services behind CGNAT.
 - [rfrp](https://github.com/HuChengSheng/rfrp) - Rust reverse proxy for NAT traversal with frp interoperability and a native mode with TLS 1.3 and automatic compression.
 - [WireGuard](https://www.wireguard.com) - Fast, modern VPN protocol.
